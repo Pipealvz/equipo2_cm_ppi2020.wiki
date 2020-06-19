@@ -1,1 +1,1 @@
-Home, práctica de la wiki
+Home
