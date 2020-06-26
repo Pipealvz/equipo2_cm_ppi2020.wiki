@@ -1,1 +1,0 @@
-Tablero de visión
