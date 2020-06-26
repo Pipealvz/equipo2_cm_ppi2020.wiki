@@ -13,3 +13,4 @@ En la actualidad se refleja que en muchas ocasiones la sociedad actual necesita 
 ![](https://github.com/Felipe-Alvarez/equipo2_cm_ppi2020/blob/master/CUADRO%20FARMACIA.png)
 ![](https://github.com/Felipe-Alvarez/equipo2_cm_ppi2020/blob/master/CUADRO%20COM%C3%9AN.png)
 ## Tablero de visión
+![](https://github.com/Felipe-Alvarez/equipo2_cm_ppi2020/blob/master/CUADRO%20VISI%C3%93N.png)
