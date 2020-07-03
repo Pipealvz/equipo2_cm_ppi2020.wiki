@@ -1,4 +1,4 @@
-# FarmApp
+# DomiApp
 
 ## Diagrama espina de pescado
 ![](https://github.com/Felipe-Alvarez/equipo2_cm_ppi2020/blob/master/ESPINA%20DE%20PESCADO.png)
