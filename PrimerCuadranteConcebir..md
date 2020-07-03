@@ -10,7 +10,6 @@ En la actualidad se refleja que en muchas ocasiones la sociedad actual necesita 
 
 ![](https://github.com/Felipe-Alvarez/equipo2_cm_ppi2020/blob/master/IDENTIFICAR%20USUARIOS.png)
 
-![](https://github.com/Felipe-Alvarez/equipo2_cm_ppi2020/blob/master/CUADRO%20LABORATORIO.png)
 ![](https://github.com/Felipe-Alvarez/equipo2_cm_ppi2020/blob/master/CUADRO%20HOSPITAL.png)
 ![](https://github.com/Felipe-Alvarez/equipo2_cm_ppi2020/blob/master/CUADRO%20EPS.png)
 ![](https://github.com/Felipe-Alvarez/equipo2_cm_ppi2020/blob/master/CUADRO%20FARMACIA.png)
