@@ -4,7 +4,7 @@
 ![](https://github.com/Felipe-Alvarez/equipo2_cm_ppi2020/blob/master/ESPINA%20DE%20PESCADO.png)
 
 ## Declaración de la situación
-En la actualidad se refleja que en muchas ocasiones la sociedad actual necesita apoyo con la entrega de algún tipo de medicamento farmacéutico, o la solicitud de estos, por parte de los usuarios. Por eso se tiene una idea de desarrollar un aplicativo, que cuente con una interfaz la cual permita al usuario solicitar medicamentos, y al cliente poder seguir todo tipo de proceso necesario para regular la entrega del producto.
+En la actualidad se refleja que en muchas ocasiones la sociedad actual necesita apoyo con la entrega de algún tipo de medicamento farmacéutico, o la solicitud de estos, por parte de los usuarios. Esto se debe a que las entidades no toman las medidas necesarias, o no se comportan adecuadamente frente a las situaciones que se presentan, lo cual crea mucha confusión, disgustos y quejas por parte de los clientes y usuarios.
 
 ## Identificación y descripción de los posibles interesados
 
