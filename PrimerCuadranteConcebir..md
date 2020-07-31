@@ -18,4 +18,4 @@ En la actualidad se refleja que en muchas ocasiones la sociedad actual necesita 
 ![](https://github.com/Felipe-Alvarez/equipo2_cm_ppi2020/blob/master/CUADRO%20VISI%C3%93N%202.png)
 
 ## Validación de usuarios
-![](https://github.com/Felipe-Alvarez/equipo2_cm_ppi2020/blob/master/VALIDACI%C3%93N%20DE%20USUARIOS.png)
+![](https://github.com/Felipe-Alvarez/equipo2_cm_ppi2020/blob/master/FORMATO%20VALIDACI%C3%93N.png)
