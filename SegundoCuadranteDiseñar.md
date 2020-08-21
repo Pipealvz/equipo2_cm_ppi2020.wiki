@@ -1,5 +1,5 @@
 ### HISTORIAS DE USUARIOS
-![](https://github.com/Felipe-Alvarez/equipo2_cm_ppi2020/blob/master/HISTORIAS%20DE%20USUARIO2.png)
+![](https://github.com/Felipe-Alvarez/equipo2_cm_ppi2020/blob/master/HISTORIAS%20DE%20USUARIO.png)
 ### MAPA HISTORIA DE USUARIOS
 
 ### PROTOTIPO DE MEDIA FIDELIDAD
