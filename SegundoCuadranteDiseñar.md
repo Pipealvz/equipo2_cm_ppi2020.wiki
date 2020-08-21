@@ -1,7 +1,7 @@
 ### HISTORIAS DE USUARIOS
 ![](https://github.com/Felipe-Alvarez/equipo2_cm_ppi2020/blob/master/HISTORIAS%20DE%20USUARIO.png)
 ### MAPA HISTORIA DE USUARIOS
-![](https://github.com/Felipe-Alvarez/equipo2_cm_ppi2020/blob/master/MAPA%20HISTORIAS.png)
+![](https://github.com/Felipe-Alvarez/equipo2_cm_ppi2020/blob/master/HISTORIAS%20DE%20USUARIO2.png)
 ### PROTOTIPO DE MEDIA FIDELIDAD
 ![](https://github.com/Felipe-Alvarez/equipo2_cm_ppi2020/blob/master/INICIO-REGISTRO.png)
 ![](https://github.com/Felipe-Alvarez/equipo2_cm_ppi2020/blob/master/FAVORITOS-HISTORIAL.png)
