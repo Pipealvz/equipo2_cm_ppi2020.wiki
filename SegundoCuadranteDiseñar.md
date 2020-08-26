@@ -5,7 +5,12 @@
 ![](https://github.com/Felipe-Alvarez/equipo2_cm_ppi2020/blob/master/MAPA%20HISTORIAS%20P-2.png)
 ![](https://github.com/Felipe-Alvarez/equipo2_cm_ppi2020/blob/master/MAPA%20HISTORIA%20P-3.png)
 ### PROTOTIPO DE MEDIA FIDELIDAD
-
+![](https://github.com/Felipe-Alvarez/equipo2_cm_ppi2020/blob/master/PANTALLA%20INICIO%20SESI%C3%93N.png)
+![](https://github.com/Felipe-Alvarez/equipo2_cm_ppi2020/blob/master/PANTALLA%20SOLICITUD.png)
+![](https://github.com/Felipe-Alvarez/equipo2_cm_ppi2020/blob/master/PANTALLA%20CONFIGURACI%C3%93N.png)
+![](https://github.com/Felipe-Alvarez/equipo2_cm_ppi2020/blob/master/PANTALLA%20FAVORITOS.png)
+![](https://github.com/Felipe-Alvarez/equipo2_cm_ppi2020/blob/master/PANTALLA%20HISTORIAL.png)
+![](https://github.com/Felipe-Alvarez/equipo2_cm_ppi2020/blob/master/PANTALLA%20NOTIFICACI%C3%93N.png)
 ### CUADRO DE OBJETOS APLICANDO METODOLOGÍA OOUX
 ![](https://github.com/Felipe-Alvarez/equipo2_cm_ppi2020/blob/master/M%C3%89TODO%20OOUX.png)
 ### FLUJO DE TAREAS
