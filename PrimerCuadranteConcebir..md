@@ -1,7 +1,7 @@
 # DomiApp
 
 ## Diagrama espina de pescado
-![](https://github.com/Felipe-Alvarez/equipo2_cm_ppi2020/blob/master/ESPINA%20DE%20PESCADO.png)
+![](https://github.com/Felipe-Alvarez/equipo2_cm_ppi2020/blob/master/IM%C3%81GENES/ESPINA%20DE%20PESCADO.png)
 
 ## Declaración de la situación
 En la actualidad se refleja que en muchas ocasiones la sociedad actual necesita apoyo con la entrega de algún tipo de medicamento farmacéutico, o la solicitud de estos, por parte de los usuarios. Esto se debe a que las entidades no toman las medidas necesarias, o no se comportan adecuadamente frente a las situaciones que se presentan, lo cual crea mucha confusión, disgustos y quejas por parte de los clientes y usuarios.
