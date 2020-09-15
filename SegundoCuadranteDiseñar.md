@@ -11,6 +11,8 @@
 ![](https://github.com/Felipe-Alvarez/equipo2_cm_ppi2020/blob/master/IM%C3%81GENES/PANTALLA%20FAVORITOS.png)
 ![](https://github.com/Felipe-Alvarez/equipo2_cm_ppi2020/blob/master/IM%C3%81GENES/PANTALLA%20HISTORIAL.png)
 ![](https://github.com/Felipe-Alvarez/equipo2_cm_ppi2020/blob/master/IM%C3%81GENES/PANTALLA%20NOTIFICACI%C3%93N.png)
+### PROTOTIPO DE ALTA FIDELIDAD
+
 ### CUADRO DE OBJETOS APLICANDO METODOLOGÍA OOUX
 ![](https://github.com/Felipe-Alvarez/equipo2_cm_ppi2020/blob/master/IM%C3%81GENES/M%C3%89TODO%20OOUX.png)
 ### FLUJO DE TAREAS
