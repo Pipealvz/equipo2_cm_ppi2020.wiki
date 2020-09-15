@@ -12,7 +12,7 @@
 ![](https://github.com/Felipe-Alvarez/equipo2_cm_ppi2020/blob/master/IM%C3%81GENES/PANTALLA%20HISTORIAL.png)
 ![](https://github.com/Felipe-Alvarez/equipo2_cm_ppi2020/blob/master/IM%C3%81GENES/PANTALLA%20NOTIFICACI%C3%93N.png)
 ### PROTOTIPO DE ALTA FIDELIDAD
-https://www.figma.com/proto/JQxFclyFYdb361F03FuDr6/Domi-App?node-id=0%3A1&scaling=min-zoom
+[Prototipo de alta fidelidad DomiApp](https://www.figma.com/proto/JQxFclyFYdb361F03FuDr6/Domi-App?node-id=0%3A1&scaling=min-zoom)
 ### CUADRO DE OBJETOS APLICANDO METODOLOGÍA OOUX
 ![](https://github.com/Felipe-Alvarez/equipo2_cm_ppi2020/blob/master/IM%C3%81GENES/M%C3%89TODO%20OOUX.png)
 ### FLUJO DE TAREAS
