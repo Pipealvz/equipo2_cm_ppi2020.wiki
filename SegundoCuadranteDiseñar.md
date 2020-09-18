@@ -16,6 +16,7 @@
 ### CUADRO DE OBJETOS APLICANDO METODOLOGÍA OOUX
 ![](https://github.com/Felipe-Alvarez/equipo2_cm_ppi2020/blob/master/IM%C3%81GENES/M%C3%89TODO%20OOUX.png)
 ### FLUJO DE TAREAS
-![](https://github.com/Felipe-Alvarez/equipo2_cm_ppi2020/blob/master/IM%C3%81GENES/DIAGRAMA%20DOMIAPP.png)
+![](https://github.com/Felipe-Alvarez/equipo2_cm_ppi2020/blob/master/IM%C3%81GENES/FLUJO%20TAREAS%20OJO.png)
+![](https://github.com/Felipe-Alvarez/equipo2_cm_ppi2020/blob/master/IM%C3%81GENES/FLUJO%20TAREAS%20MANO.png)
 ### FORMATO DE VALIDACIÓN
 ![](https://github.com/Felipe-Alvarez/equipo2_cm_ppi2020/blob/master/IM%C3%81GENES/VALIDACIONES%20II.png)
