@@ -1,5 +1,5 @@
 ### HISTORIAS DE USUARIOS
-![](https://github.com/Felipe-Alvarez/equipo2_cm_ppi2020/blob/master/IM%C3%81GENES/HISTORIAS%20DE%20USUARIO.png)
+![](https://github.com/Felipe-Alvarez/equipo2_cm_ppi2020/blob/master/IM%C3%81GENES/media.jpg)
 ### MAPA HISTORIA DE USUARIOS
 ![](https://github.com/Felipe-Alvarez/equipo2_cm_ppi2020/blob/master/IM%C3%81GENES/MAPA%20HISTORIA%20P-1.png)
 ![](https://github.com/Felipe-Alvarez/equipo2_cm_ppi2020/blob/master/IM%C3%81GENES/MAPA%20HISTORIAS%20P-2.png)
