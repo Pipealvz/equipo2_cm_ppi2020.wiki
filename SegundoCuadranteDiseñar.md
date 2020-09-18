@@ -17,6 +17,6 @@
 ![](https://github.com/Felipe-Alvarez/equipo2_cm_ppi2020/blob/master/IM%C3%81GENES/M%C3%89TODO%20OOUX.png)
 ### FLUJO DE TAREAS
 ![](https://github.com/Felipe-Alvarez/equipo2_cm_ppi2020/blob/master/IM%C3%81GENES/FLUJO%20TAREAS%20OJO.png)
-![](https://github.com/Felipe-Alvarez/equipo2_cm_ppi2020/blob/master/IM%C3%81GENES/FLUJO%20TAREAS%20MANO.png)
+![](https://github.com/Felipe-Alvarez/equipo2_cm_ppi2020/blob/master/IM%C3%81GENES/FLUJO%20TAREAS%20OJO2.png)
 ### FORMATO DE VALIDACIÓN
 ![](https://github.com/Felipe-Alvarez/equipo2_cm_ppi2020/blob/master/IM%C3%81GENES/VALIDACIONES%20II.png)
