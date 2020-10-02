@@ -11,3 +11,4 @@ Próximo...
 ![](https://github.com/Felipe-Alvarez/equipo2_cm_ppi2020/blob/master/Im%C3%A1genes_Wiki/DEF_BACKEND_SOLICITUD.png)
 ![](https://github.com/Felipe-Alvarez/equipo2_cm_ppi2020/blob/master/Im%C3%A1genes_Wiki/DEF_BACKEND_HISTORIAL.png)
 ![](https://github.com/Felipe-Alvarez/equipo2_cm_ppi2020/blob/master/Im%C3%A1genes_Wiki/DEF_BACKEND_FAVORITOS.png)
+![](https://github.com/Felipe-Alvarez/equipo2_cm_ppi2020/blob/master/Im%C3%A1genes_Wiki/DEF_BACKEND_AJUSTES.png)
