@@ -6,3 +6,7 @@ Próximo...
 ![](https://github.com/Felipe-Alvarez/equipo2_cm_ppi2020/blob/master/Im%C3%A1genes_Wiki/CONCEPTUAL%20ENTIDAD-RELACI%C3%93N.png)
 
 ### SERVICIOS BACKEND
+![](https://github.com/Felipe-Alvarez/equipo2_cm_ppi2020/blob/master/Im%C3%A1genes_Wiki/DEF_BACKEND_SESIÓN.png)
+![](https://github.com/Felipe-Alvarez/equipo2_cm_ppi2020/blob/master/Im%C3%A1genes_Wiki/DEF_BACKEND_REGISTRO.png)
+![](https://github.com/Felipe-Alvarez/equipo2_cm_ppi2020/blob/master/Im%C3%A1genes_Wiki/DEF_BACKEND_HISTORIAL.png)
+![](https://github.com/Felipe-Alvarez/equipo2_cm_ppi2020/blob/master/Im%C3%A1genes_Wiki/DEF_BACKEND_FAVORITOS.png)
