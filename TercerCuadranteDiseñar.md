@@ -1,3 +1,5 @@
 ### FRONTEND
 
 Próximo...
+
+### MODELO ENTIDAD-RELACIÓN
