@@ -15,3 +15,6 @@ Próximo...
 
 ### VALIDACIONES
 ![](https://github.com/Felipe-Alvarez/equipo2_cm_ppi2020/blob/master/Im%C3%A1genes_Wiki/validaciones-3.jpeg)
+
+### MODELO LÓGICO DE DATOS
+![](https://github.com/Felipe-Alvarez/equipo2_cm_ppi2020/blob/master/Im%C3%A1genes_Wiki/MODELO-L%C3%93GICO.png)
