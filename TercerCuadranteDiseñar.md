@@ -14,6 +14,9 @@ https://github.com/Felipe-Alvarez/equipo2_cm_ppi2020/projects
 ![](https://github.com/Felipe-Alvarez/equipo2_cm_ppi2020/blob/master/Im%C3%A1genes_Wiki/DEF_BACKEND_FAVORITOS.png)
 ![](https://github.com/Felipe-Alvarez/equipo2_cm_ppi2020/blob/master/Im%C3%A1genes_Wiki/DEF_BACKEND_AJUSTES.png)
 
+### BASE DE DATOS
+https://console.clever-cloud.com/users/me/addons/addon_c80e35dd-a25b-46e5-9107-8384c2680bda
+
 ### MODELO LÓGICO DE DATOS
 ![](https://github.com/Felipe-Alvarez/equipo2_cm_ppi2020/blob/master/Im%C3%A1genes_Wiki/MODELO-L%C3%93GICO.png)
 
