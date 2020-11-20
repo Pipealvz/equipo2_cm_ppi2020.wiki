@@ -1,7 +1,7 @@
 ### FRONTEND
 
 Se encuentra en constante edición. Sólo estará disponible en la pestaña de proyectos de GitHub (Proyecto DomiApp).
-https://github.com/Felipe-Alvarez/equipo2_cm_ppi2020/projects
+<a href="https://github.com/Felipe-Alvarez/equipo2_cm_ppi2020/projects" target="_blank">Atrás</a>
 
 ### MODELO ENTIDAD-RELACIÓN
 ![](https://github.com/Felipe-Alvarez/equipo2_cm_ppi2020/blob/master/Im%C3%A1genes_Wiki/CONCEPTUAL%20ENTIDAD-RELACI%C3%93N.png)
